@@ -1,0 +1,8 @@
+.venv/
+.env
+agent/.env
+agent/.adk/
+__pycache__/
+*.pyc
+*.db
+hitl_queue.json
