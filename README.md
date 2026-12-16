@@ -1,4 +1,5 @@
 # Agent obsługi zwrotów i reklamacji z Human-in-the-Loop (Google ADK)
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AI-Solar-MD/genai-returns-hitl-agent/blob/main/demo.ipynb)
 
 Prototyp systemu wspierającego obsługę zwrotów i reklamacji w e-commerce, zaprojektowany z perspektywy **GenAI Business Analysta**. Łączy analizę procesu biznesowego, twarde ograniczenia bezpieczeństwa (*guardrails*) w warstwie narzędzi oraz automatyczną ewaluację zachowania agenta.
